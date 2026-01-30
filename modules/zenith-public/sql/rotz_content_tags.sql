@@ -4,7 +4,11 @@
 -- Tags content that was added with the Rise of the Zilart expansion
 -- and subsequent updates during the ROTZ era (April 2003 - September 2004)
 --
--- Sources:
+-- Note: FFXI launched in Japan on May 16, 2002. When NA launched on
+-- October 28, 2003, Rise of the Zilart was bundled with the base game.
+-- This file tags content added to JP servers during the ROTZ era.
+--
+-- === English Sources (PlayOnline patch notes) ===
 -- - April 14, 2003: http://www.playonline.com/comnews/200304152139.html
 -- - July 17, 2003: http://www.playonline.com/comnews/200307172028.html
 -- - October 21, 2003: http://www.playonline.com/comnewsus/200310210583.html
@@ -12,10 +16,26 @@
 -- - February 26, 2004: http://www.playonline.com/comnewsus/200402264502.html
 -- - April 22, 2004: http://www.playonline.com/comnewsus/200404226037.html
 -- - June 29, 2004: http://www.playonline.com/comnewsus/040629fg5rh3.html
+--
+-- === Japanese Sources (verification) ===
+-- - ジラートの幻影 (ROTZ overview): https://wiki.ffo.jp/html/603.html
+-- - ジラートミッション (ZM timeline): https://wiki.ffo.jp/html/279.html
+-- - 2003年4月15日 VU (ROTZ launch): https://wiki.ffo.jp/html/32074.html
+-- - 2003年7月17日 VU (Tu'Lia, Lv70 cap): https://wiki.ffo.jp/html/32067.html
+-- - 2003年10月21日 VU (ZM finale): https://wiki.ffo.jp/html/32066.html
+-- - Wikipedia JP (release dates): https://ja.wikipedia.org/wiki/ファイナルファンタジーXI
+--
+-- Key JP dates confirmed:
+-- - 2003/04/15: Pre-release VU (Summoner unlocked for existing players)
+-- - 2003/04/17: ジラートの幻影 retail release (SAM/NIN/DRG + new areas)
+-- - 2003/07/17: Tu'Lia opened, Lv70 cap, AF for new jobs, Regen II, Etudes
+-- - 2003/10/21: ZM finale (宿星の座), Sleepga/Sleepga II, new NMs
+-- - 2003/12/16: Flash, Stun, synth cap 100, Storage, furniture recipes
 -- -----------------------------------
 
 -- ============================================
--- April 14/17, 2003 - ROTZ Launch
+-- April 15/17, 2003 - ROTZ Launch
+-- JP Source: https://wiki.ffo.jp/html/603.html
 -- ============================================
 
 -- WHM Spells
@@ -46,7 +66,8 @@ UPDATE `abilities` SET `content_tag` = 'ROTZ' WHERE `name` = 'call_beast';
 UPDATE `abilities` SET `content_tag` = 'ROTZ' WHERE `name` = 'unlimited_shot';
 
 -- ============================================
--- July 17, 2003
+-- July 17, 2003 - Tu'Lia, Lv70 cap, new spells
+-- JP Source: https://wiki.ffo.jp/html/32067.html
 -- ============================================
 
 -- WHM Spells
@@ -63,7 +84,8 @@ UPDATE `spell_list` SET `content_tag` = 'ROTZ' WHERE `name` = 'puppets_operetta'
 UPDATE `spell_list` SET `content_tag` = 'ROTZ' WHERE `name` = 'vital_etude';
 
 -- ============================================
--- October 21, 2003
+-- October 21, 2003 - ZM finale, new NMs
+-- JP Source: https://wiki.ffo.jp/html/32066.html
 -- ============================================
 
 -- BLM Sleep Spells
