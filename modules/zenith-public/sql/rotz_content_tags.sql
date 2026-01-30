@@ -121,6 +121,62 @@ UPDATE `npc_list` SET `content_tag` = 'ROTZ' WHERE `name` = 'Herald' AND `conten
 UPDATE `npc_list` SET `content_tag` = 'ROTZ' WHERE `name` = 'Fyi_Chalmwoh';
 
 -- ============================================
+-- December 16, 2003 - Synthesis Recipes
+-- Source: https://ffxi.allakhazam.com/wiki/December_16,_2003_Update_Notes_(FFXI)
+-- "The skill cap for synthesis skills has been raised to 100 (Veteran)."
+-- "New synthesis recipes have been added for each type of skill."
+-- "Mog House functions have been expanded with the addition of the 'Storage' menu item."
+-- ============================================
+
+-- FURNITURE RECIPES (Mog House expansion content)
+-- Storage system added December 16, 2003
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Workbench';
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Maple Table';
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Simple Bed';
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Tarutaru Stool';
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Wicker Box';
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Tarutaru Desk';
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Oak Table';
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Oak Bed';
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Desk';
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Mahogany Bed';
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Chest';
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Coffer';
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Secretaire';
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Chiffonier';
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Bureau';
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Commode';
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = "Noble's Bed";
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Cabinet';
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Dresser';
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Royal Bed';
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Armoire';
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Bookshelf';
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Royal Bookshelf';
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Bronze Bed';
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Millionaire Desk';
+
+-- NINJA TOOLS (Ninjutsu added with ROTZ jobs - April 2003)
+-- Ninja Tools AH category added: December 16, 2003 update
+-- Source: https://ffxi.allakhazam.com/wiki/December_16,_2003_Update_Notes_(FFXI)
+-- "Ninja Tools - Tools used to cast ninjutsu. (e.g. shihei)"
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Uchitake';
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Shihei';
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Tsurara';
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Kodoku' AND `content_tag` IS NULL;
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Jusatsu';
+
+-- WEAPONS (ROTZ content)
+-- Uchigatana is a Great Katana for SAM/NIN (ROTZ jobs)
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Uchigatana';
+
+-- ARMOR - Cursed Items (Abjuration system, Tu'Lia/Sky content)
+-- High-level recipes added December 16, 2003 when skill cap raised to 100
+-- Abjuration gear is ROTZ endgame content from Tu'Lia gods
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Cursed Hauberk';
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Cursed Pumps';
+
+-- ============================================
 -- Dynamis Zone Trailmarking
 -- Note: Zone-level content gating is handled via the Dynamis entry system
 -- and prismatic hourglass requirements, not content_tag on zone_settings.
