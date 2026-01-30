@@ -176,6 +176,23 @@ UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Uchigata
 UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Cursed Hauberk';
 UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Cursed Pumps';
 
+-- ARMOR - Hachiman Set (SAM-only, ROTZ job)
+-- Level 70 gear, Smithing 93-96 (skill cap raised Dec 2003)
+-- Uses Viridian Urushi from ROTZ ENM battles (Bearclaw Pinnacle, Boneyard Gully)
+-- Changing from COP to ROTZ as SAM is a ROTZ job
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Hachiman Jinpachi';
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Hachiman Kote';
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Hachiman Sune-Ate';
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Hachiman Domaru';
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Hachiman Hakama';
+
+-- FOOD (ROTZ content)
+-- Pamama items use Pamamas (sold in Kazham, ROTZ region)
+-- High-level cooking recipes added December 2003 when skill cap raised to 100
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Pamama Tart';      -- Cooking 56, uses Pamamas
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Navarin';          -- Cooking 77 (above original cap)
+UPDATE `synth_recipes` SET `content_tag` = 'ROTZ' WHERE `ResultName` = 'Pamama au Lait';   -- Cooking 81, uses Pamamas
+
 -- ============================================
 -- Dynamis Zone Trailmarking
 -- Note: Zone-level content gating is handled via the Dynamis entry system
